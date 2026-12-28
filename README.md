@@ -24,10 +24,10 @@ Roam The World is a mobile app where travelers post about their trips and find i
 - **Explore by country.** Search destinations and browse what others posted about each country.
 - **Map.** An interactive map with your location and place search.
 - **Airlines.** Search airlines and open their details.
-- **Chat.** Message other travelers directly from their posts.
-- **Notifications.** Push notifications for new activity.
+- **Chat.** Message other travelers inside the app.
+- **Notifications.** Push notifications for new messages.
 - **Premium.** Monthly and quarterly subscriptions, paid with Stripe.
-- **Easy sign in.** Email with verification, Google sign in and password reset.
+- **Secure sign in.** Email sign up with verification and password reset.
 
 ---
 
