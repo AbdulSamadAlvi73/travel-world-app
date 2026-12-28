@@ -1,16 +1,40 @@
-# roam_the_world_app
+<div align="center">
 
-A new Flutter project.
+<img src=".github/logo.png" alt="Roam The World logo" width="120" height="120" />
 
-## Getting Started
+# Roam The World
 
-This project is a starting point for a Flutter application.
+**A travel community app. Share your trips, discover places and meet other travelers.**
 
-A few resources to get you started if this is your first Flutter project:
+![Flutter](https://img.shields.io/badge/Flutter-02569b?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175c2?style=flat-square&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-dd2c00?style=flat-square&logo=firebase&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285f4?style=flat-square&logo=googlemaps&logoColor=white)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+</div>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## About
+
+Roam The World is a mobile app where travelers post about their trips and find ideas for the next one. Each post holds the destination, travel dates, airline, photos and the story of the trip, so others can browse by country and get in touch.
+
+## Features
+
+- **Trip posts.** Share a destination with dates, airline, photos, tags and your experience.
+- **Explore by country.** Search destinations and browse what others posted about each country.
+- **Map.** An interactive map with your location and place search.
+- **Airlines.** Search airlines and open their details.
+- **Chat.** Message other travelers directly from their posts.
+- **Notifications.** Push notifications for new activity.
+- **Premium.** Monthly and quarterly subscriptions, paid with Stripe.
+- **Easy sign in.** Email with verification, Google sign in and password reset.
+
+---
+
+<div align="center">
+
+Built by [Abdul Samad Alvi](https://github.com/AbdulSamadAlvi73), founder of [Cybrix](https://cybrixpk.com)
+
+[GitHub](https://github.com/AbdulSamadAlvi73) · [LinkedIn](https://www.linkedin.com/in/abdulsamadalvi/)
+
+</div>
